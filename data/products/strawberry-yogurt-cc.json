@@ -1,0 +1,80 @@
+{
+  "slug": "strawberry-yogurt-cc",
+  "name": "딸기 요거트 쫀득쿠키",
+  "shortDescription": "통딸기/요거트 조합의 상큼 쫀득쿠키",
+  "description": "통딸기와 요거트 풍미가 조화로운 쫀득쿠키입니다.\n- 보관: 서늘한 곳 또는 냉장 권장\n- 알레르기: 우유/밀/계란(사용 원재료에 맞게 수정)",
+  "basePrice": 5400,
+  "images": [
+    "/products/strawberry-yogurt-cc/1.jpg",
+    "/products/strawberry-yogurt-cc/2.jpg"
+  ],
+  "isFeatured": true,
+  "tags": [
+    "베스트",
+    "상큼",
+    "선물추천"
+  ],
+  "options": [
+    {
+      "id": "taste",
+      "name": "맛선택",
+      "required": true,
+      "values": [
+        {
+          "id": "straw",
+          "label": "딸기 요거트 쫀득쿠키",
+          "priceDelta": 0
+        },
+        {
+          "id": "straw_choco",
+          "label": "딸기 초코크런치 쫀득쿠키",
+          "priceDelta": 500
+        }
+      ]
+    },
+    {
+      "id": "set",
+      "name": "세트",
+      "required": true,
+      "values": [
+        {
+          "id": "one",
+          "label": "1개",
+          "priceDelta": 0
+        },
+        {
+          "id": "four",
+          "label": "4개 세트",
+          "priceDelta": 15000
+        },
+        {
+          "id": "eight",
+          "label": "8개 세트",
+          "priceDelta": 32000
+        }
+      ]
+    },
+    {
+      "id": "wrap",
+      "name": "포장",
+      "required": false,
+      "values": [
+        {
+          "id": "basic",
+          "label": "기본 포장",
+          "priceDelta": 0
+        },
+        {
+          "id": "gift",
+          "label": "선물 포장",
+          "priceDelta": 1000
+        }
+      ]
+    }
+  ],
+  "shipping": {
+    "baseFee": 4000,
+    "freeOver": 40000,
+    "note": "제주/도서산간 추가배송비는 정책에 맞게 수정"
+  }
+}

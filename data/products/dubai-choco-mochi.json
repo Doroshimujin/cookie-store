@@ -1,0 +1,39 @@
+{
+  "slug": "dubai-choco-mochi",
+  "name": "두바이 초코모찌",
+  "shortDescription": "초코 코팅 + 쫀득 모찌 식감",
+  "description": "두바이 스타일 초코 코팅과 모찌의 쫀득함이 포인트.\n사진/상세 설명은 실제 레시피/원재료 기준으로 수정하세요.",
+  "basePrice": 10600,
+  "images": [
+    "/products/dubai-choco-mochi/1.jpg"
+  ],
+  "isFeatured": true,
+  "tags": [
+    "진한초코",
+    "쫀득",
+    "인기"
+  ],
+  "options": [
+    {
+      "id": "size",
+      "name": "수량",
+      "required": true,
+      "values": [
+        {
+          "id": "2p",
+          "label": "2개",
+          "priceDelta": 0
+        },
+        {
+          "id": "4p",
+          "label": "4개",
+          "priceDelta": 9000
+        }
+      ]
+    }
+  ],
+  "shipping": {
+    "baseFee": 4000,
+    "freeOver": 40000
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "assorted-box",
+  "name": "대용량 쫀득쿠키 믹스박스",
+  "shortDescription": "여러 맛을 한 박스에 — 단체/선물용",
+  "description": "여러 맛을 섞어 구성한 믹스박스입니다.\n구성 옵션을 실제 판매 방식에 맞춰 조정하세요.",
+  "basePrice": 12000,
+  "images": [
+    "/products/assorted-box/1.jpg"
+  ],
+  "isFeatured": false,
+  "tags": [
+    "단체",
+    "선물",
+    "구성"
+  ],
+  "options": [
+    {
+      "id": "weight",
+      "name": "중량",
+      "required": true,
+      "values": [
+        {
+          "id": "150g",
+          "label": "150g",
+          "priceDelta": 0
+        },
+        {
+          "id": "300g",
+          "label": "300g",
+          "priceDelta": 12000
+        }
+      ]
+    }
+  ],
+  "shipping": {
+    "baseFee": 4000,
+    "freeOver": 40000
+  }
+}

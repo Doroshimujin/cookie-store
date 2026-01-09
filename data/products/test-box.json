@@ -1,0 +1,39 @@
+{
+  "slug": "test-box",
+  "name": "쫀득쿠키 6구 선물 세트 답례품 결혼 회사 단체 주문 쿠키멜로우 6가지맛 1개씩 [원산지:마시멜로(필리핀), 탈지분유(국산), 버터(프랑스), 오레오(동서식품) 이외 상세설명표시]",
+  "shortDescription": "6구 선물 세트",
+  "description": "쫀득쿠키 6구 선물 세트 답례품 결혼 회사 단체 주문 쿠키멜로우 6가지맛 1개씩 [원산지:마시멜로(필리핀), 탈지분유(국산), 버터(프랑스), 오레오(동서식품) 이외 상세설명표시]",
+  "basePrice": 25000,
+  "images": [
+    "/products/test-box/1.jpg"
+  ],
+  "isFeatured": true,
+  "tags": [
+    "세트",
+    "답례품",
+    "선물"
+  ],
+  "options": [
+    {
+      "id": "size",
+      "name": "수량",
+      "required": true,
+      "values": [
+        {
+          "id": "2p",
+          "label": "2개",
+          "priceDelta": 0
+        },
+        {
+          "id": "4p",
+          "label": "4개",
+          "priceDelta": 9000
+        }
+      ]
+    }
+  ],
+  "shipping": {
+    "baseFee": 4000,
+    "freeOver": 40000
+  }
+}
